@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add product - Mini E-Commerce</title>
+
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm fixed-top ">
+  <div class="container">
+   
+    <a class="navbar-brand fw-bold fs-4 antika" href="product.html">Antika</a>
+
+    
+    <button id="tg" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+      aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    
+    <div class="collapse navbar-collapse " id="mainNavbar">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link  " href="product.html">Product</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="addproduct.html">Add Product</a></li>
+      </ul>
+
+      
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+<li class="nav-item me-3">
+  <a id="theme-toggle" class="nav-link" href="#">
+    <i class="fa-solid fa-moon"></i>
+  </a>
+</li>
+
+
+
+        <li class="nav-item me-3">
+          <a class="nav-link position-relative" href="cart.html">
+           <i class="fa-solid fa-cart-shopping   text-success"></i>
+            
+              
+            
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="btn btn-outline-success" href="index.html">Logout</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    </header>
+
+
+    <main style="padding-top:100px;">
+  <section class="container my-5">
+    <div class="row justify-content-center ">
+      <div class="col-md-8">
+        <h2 class="text-center mb-4 text-success ">Add New Product</h2>
+        <form id="addProductForm">
+          <div class="mb-3">
+            <label for="productName" class="form-label">Product Name</label>
+            <input type="text" id="productName" class="form-control" placeholder="Enter product name">
+          </div>
+          <div class="mb-3">
+            <label for="productPrice" class="form-label">Price</label>
+            <input type="number" id="productPrice" class="form-control" placeholder="Enter price">
+          </div>
+          <div class="mb-3">
+            <label for="productImage" class="form-label">Image URL</label>
+            <input type="text" id="productImage" class="form-control" placeholder="Enter image URL">
+          </div>
+          <button type="submit" class="btn btn-success w-100">Add Product</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-dark text-white-50 py-5">
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- العمود الأول -->
+      <div class="col-12 col-md-4">
+        <h2 class="logo text-white">
+          <i class="fa-solid fa-house"></i> Antika
+        </h2>
+        <p>
+          Antika is your destination for unique and elegant home décor pieces
+          that bring warmth, charm, and a personal touch to every corner of your home.
+        </p>
+        <h5 class="text-white">Follow Us</h5>
+        <ul class="list-unstyled d-flex gap-3 pt-3">
+          <li>
+            <a href="https://twitter.com" target="_blank" class="text-success fs-4">
+              <i class="fa-brands fa-twitter"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://facebook.com" target="_blank" class="text-success fs-4">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://instagram.com" target="_blank" class="text-success fs-4">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://linkedin.com" target="_blank" class="text-success fs-4">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- العمود الثاني -->
+      <div class="col-12 col-md-4">
+        <h5 class="text-white">Subscribe to Our Newsletter</h5>
+        <p>
+          Stay inspired! Sign up to receive updates on our latest décor collections,
+          special offers, and styling tips for your home.
+        </p>
+        <div class="input-group mb-3">
+          <input type="email" class="form-control" placeholder="Enter Your Email Address">
+          <button class="btn btn-success">
+            <i class="fa-solid fa-envelope"></i> Subscribe
+          </button>
+        </div>
+        <h5 class="text-white">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="product.html" class="text-success">Products</a></li>
+          <li><a href="#" class="text-success">Offers</a></li>
+          <li><a href="about.html" class="text-success">About Us</a></li>
+          <li><a href="#" class="text-success">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- العمود الثالث -->
+      <div class="col-12 col-md-4">
+        <h5 class="text-white">Get in Touch</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2">
+            <i class="fa-solid fa-location-dot text-success"></i>
+            <span class="ms-2">123 Antika Street, Cairo, Egypt</span>
+          </li>
+          <li class="mb-2">
+            <i class="fa-solid fa-envelope text-success"></i>
+            <a href="mailto:info@antika.com" class="ms-2 text-success">info@antika.com</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone text-success"></i>
+            <a href="tel:+20 123 456 789" class="ms-2 text-success">+20 123 456 789</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+     <script src="bootstrap.min.js"></script>
+     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="addproduct.js"></script>
+     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+    
+</body>
+</html>

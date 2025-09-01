@@ -1,0 +1,81 @@
+
+*{
+    margin:0;
+    padding: 0;
+}
+
+
+    .navbar{
+    background-color:  rgb(232, 232, 220) !important;
+}
+
+
+.antika{
+  color: transparent;
+  background:linear-gradient(to right,rgb(88, 54, 14),rgb(9, 146, 9));
+  background-clip: text;
+}
+
+
+
+.btn-success-hover, .btn-danger-hover {
+  background-color: transparent;
+  color: transparent;
+  border: 1px solid transparent;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+
+.product-card:hover .btn-success-hover {
+  background-color: #198754; 
+  color: white;
+}
+
+.product-card:hover .btn-danger-hover {
+  background-color: #dc3545; 
+  color: white;
+}
+
+
+
+/* الوضع الداكن */
+.dark-mode {
+  background-color: #121212 !important;
+  color: white !important;
+}
+
+.dark-mode .navbar {
+  background-color: #1f1f1f !important;
+}
+
+.dark-mode a {
+  color: #fff !important;
+}
+
+.dark-mode .swiper-slide img {
+  border: 2px solid #fff;
+}
+
+.dark-mode #tg {
+  border-color: rgb(34, 161, 41); 
+}
+
+
+#mainNavbar > ul:first-of-type li {
+  position: relative;
+}
+
+#mainNavbar > ul:first-of-type li::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(to right, rgb(88, 54, 14), rgb(9, 146, 9));
+  transition: 0.5s;
+}
+
+#mainNavbar > ul:first-of-type li:hover::after {
+  width: 100%;
+}
